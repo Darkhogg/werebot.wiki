@@ -20,16 +20,33 @@ When the night starts, the main channel is silenced so that nobody can talk.  We
 
 ### Day
 
-When the day starts, anyone still alive is given voice again, while dead players remain silent until the game ends.  At the start of the day, the bot announces the deaths that took place during the night and any new ones derived from these.  Afterwards, players have some quiet time to speak and decide who should die.  After a minute or so, the bot announces that the town is angry and want somebody dead, and players can start to use the [[!vote|Commands#vote]] command to select who they want to lynch.  At the end of the voting time, the player with the most votes die.  If there's a tie, then nobody dies.
+When the day starts, anyone still alive is given voice again, while dead players remain silent until the game ends.  At the start of the day, the bot announces the deaths that took place during the night and any new ones derived from these.  Afterwards, players have some quiet time to speak and decide who should die.  After a minute or so, the bot announces that the town is angry and want somebody dead, and players can start to use the [[!vote|Commands#vote-target]] command to select who they want to lynch.  At the end of the voting time, the player with the most votes die.  If there's a tie, then nobody dies.
+
 Characters
 ----------
 
 
 ### Villagers
 
+Villagers are regular human beings with no special characteristics.  They live in fear of the werewolves, who already killed most of the town, and every day gather at the town plaza to discuss who might be a werewolf and kill them.
 
-### Wolves
+Every player in the game must behave as if they were a plain villager: Werewolves so that they're not immediately killed by the town, and characters with special abilities so that werewolves don't kill them in the night.
+
+The only action villagers can take, along with everyone else in town, is to [[vote|Commands#vote-target]] who they want to lynch that day.
+
+
+### Werewolves
+
+Werewolves are regular citizens during the day, but at night, they become blood-thirsty wolves.  They will kill a villager every night unless stopped.
+
+At night, wolves will discuss who they want to attack and kill at their own private IRC channel.  when they're done talking, they can [[vote who to kill|Commands#kill-victim]].  If they don't reach consensus, the most voted villager will be attacked; if a tie happens, a random victim will be chosen from the most voted villagers.
 
 
 Victory
 -------
+
+The game can end with the following conditions:
+
+  + **Villagers** win when every werewolf is killed and at least one villager is alive.
+  + **Werewolves** win when every villager is killed and at least one werewolf is alive.
+  + If at the end of a day or night *everyone* is dead, nobody wins.
