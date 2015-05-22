@@ -68,6 +68,8 @@ You *must* specify the name of the current victim as a precaution to ensure you 
 
 Saving someone gives you the advantage of knowing that they're not werewolves.  Nobody but you and the werewolves will know they were about to die, not even themselves!  Be wise, though, as you only have **one** life potion for the duration of the game!
 
+(Discuss if the witch should know the victim of the werewolves after using the life potion at [issue #1](https://github.com/Darkhogg/werebot/issues/1))
+
 Also note that the potion only protects him from the attack of the werewolves, but they will die from other causes such as suicide or a shotgun shot.
 
 This command must be issued at night, so be sure to do it as `/msg Werebot !life <target>`.
@@ -79,11 +81,15 @@ As the **witch**, uses your death potion to kill anyone.  If you don't want to k
 
 You are not allowed to kill the werewolf victim for this night for obvious reasons, but otherwise can kill anyone but yourself.  The cause of the death will be public, so be careful!  Be wise, too, as you only have **one** death potion for the duration of the game.
 
+(Discuss if the witch should know the victim of the werewolves after using the life potion at [issue #1](https://github.com/Darkhogg/werebot/issues/1))
+
 This command must be issued at night, so be sure to do it as `/msg Werebot !death <target>`.
 
 ### `!revenge <target>`
 
-As the **hunter**, allows you to use your last breath to grab your shotgun and kill whoever you want.  If you don't want to avenge your death, you can specify `-` as the *&lttarget>*.  (Discuss whether the hunter should be allowed to kill at any time he dies or only when lynched on [issue #2](https://github.com/Darkhogg/werebot/issues/2)).
+As the **hunter**, allows you to use your last breath to grab your shotgun and kill whoever you want.  If you don't want to avenge your death, you can specify `-` as the *&lttarget>*.
+
+(Discuss whether the hunter should be allowed to kill at any time he dies or only when lynched on [issue #2](https://github.com/Darkhogg/werebot/issues/2))
 
 This command might be issued during the night, but when issued during the day, it will be issued *after your death takes effect* and therefore you won't have a voice.  Remember, then, to issue it as `/msg Werebot !revenge <target>`.
 
