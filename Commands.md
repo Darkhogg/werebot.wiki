@@ -1,13 +1,13 @@
 The way players communicate their actions to the bot is through the use of *commands*.  All commands start with a `!` character and will be listened to at all times.
 
-During the day and when not playing, all commands related to the game can be issued directly in the main `#werebot` channel.  However, during the night, this channel is silenced to avoid accidentally disclosing your character by writing commands there.  Instead, command must be issued either on the `#werebot.lair` (if you are a werewolf) or directly to the bot.  for the latter, there are two options:
+During the day and when not playing, all commands related to the game can be issued directly in the main `#werebot` channel.  However, during the night, this channel is silenced to avoid accidentally disclosing your character by writing commands there.  Instead, commands must be issued either on the `#werebot.lair` (if you are a werewolf) or directly to the bot.  for the latter, there are two options:
 
   + Opening a private message window with the bot (`/query Werebot`) and writing commands there.
   + Sending the message directly by prefixing your command with `/msg Werebot`. For example, `/msg Werebot !see John` would issue the `!see John` command.
 
 The second option is recommended, as having a private conversation with the bot will make any messages from it be sent there instead of to your currently open window, making it more difficult for you to keep track of the game.
 
-Commands that need arguments are specified in the list as `!command <argument>`.  The angular brackets there `<` and `>`) must not be included in the command itself: they're only informative of that being an argument.
+Commands that need arguments are specified in the list as `!command <argument>`.  The angular brackets there (`<` and `>`) must not be included in the command itself: they're only informative of that being an argument.
 
 Basic
 -----
