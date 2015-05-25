@@ -7,3 +7,7 @@ In this wiki, the following data is implied:
   + The werewolf lair channel is `#werebot.lair`.
 
 These values are OK for the officially deployed bot, but might differ if you're playing with an unofficial deploy of the bot.
+
+---
+
+To watch the development state of the bot and submit new ideas or bug reports, go to the [issues](https://github.com/Darkhogg/werebot/issues) section of the repository.
