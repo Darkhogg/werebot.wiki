@@ -40,22 +40,22 @@ This command is aliased as `!v`.
 Character Specific
 ------------------
 
-### `!kill <victim>`
+### `!attack <victim>`
 
-If you are a **werewolf**, vote to kill a *&lt;victim>*.  This command can be re-issued if you decide to change your vote later.  You might also vote blank using `-` as the *&lt;victim>*.
+If you are a **werewolf**, vote to attack a *&lt;victim>*.  This command can be re-issued if you decide to change your vote later.  You might also vote blank using `-` as the *&lt;victim>*.
 
-However, as soon as every werewolf has voted and there is no tie, the phase will end without giving you the chance of changing your vote.  The reason changing your vote is enabled is so you can resolve ties manually.  If a tie is not resolved as the killing time ends, a random player from the most voted will die.
+However, as soon as every werewolf has voted and there is no tie, the phase will end without giving you the chance of changing your vote.  The reason changing your vote is enabled is so you can resolve ties manually.  If a tie is not resolved as the attacking time ends, a random player from the most voted will die.
 
 This command must be issued during the night, so be sure to do it directly to the bot or in the `#werebot.lair` channel!
 
-This command is aliased as `!k`.
+This command is aliased as `!a`.
 
 
 ### `!see <target>`
 
-As the **seer** and during the night, reveal the rle of *&lt;target>*.  You might skip this ability by specifying `-` as the *&lt;target>*, even if it doesn't really makes much sense.
+As the **seer** and during the night, reveal the role of *&lt;target>*.  You might skip this ability by specifying `-` as the *&lt;target>*, even if it doesn't really makes much sense.
 
-Note that you can reveal any player's role except yours even if you previously have.  The bot will not prevent you from it and you will lose your change to see a new player's role, as this ability can only be performed once per turn.
+Note that you can reveal any player's role except yours , even if you already saw that player's role previously.  It's up to you not to screw up.
 
 This command must be issued at night, so be sure to do it as `/msg Werebot !see <target>`.
 
@@ -68,7 +68,7 @@ You *must* specify the name of the current victim as a precaution to ensure you 
 
 Saving someone gives you the advantage of knowing that they're not werewolves.  Nobody but you and the werewolves will know they were about to die, not even themselves!  Be wise, though, as you only have **one** life potion for the duration of the game!
 
-(Discuss if the witch should know the victim of the werewolves after using the life potion at [issue #1](https://github.com/Darkhogg/werebot/issues/1))
+> Discuss if the witch should know the victim of the werewolves after using the life potion at [issue #1](https://github.com/Darkhogg/werebot/issues/1)
 
 Also note that the potion only protects him from the attack of the werewolves, but they will die from other causes such as suicide or a shotgun shot.
 
@@ -81,7 +81,7 @@ As the **witch**, uses your death potion to kill anyone.  If you don't want to k
 
 You are not allowed to kill the werewolf victim for this night for obvious reasons, but otherwise can kill anyone but yourself.  The cause of the death will be public, so be careful!  Be wise, too, as you only have **one** death potion for the duration of the game.
 
-(Discuss if the witch should know the victim of the werewolves after using the life potion at [issue #1](https://github.com/Darkhogg/werebot/issues/1))
+> Discuss if the witch should know the victim of the werewolves after using the life potion at [issue #1](https://github.com/Darkhogg/werebot/issues/1)
 
 This command must be issued at night, so be sure to do it as `/msg Werebot !death <target>`.
 
@@ -89,7 +89,7 @@ This command must be issued at night, so be sure to do it as `/msg Werebot !deat
 
 As the **hunter**, allows you to use your last breath to grab your shotgun and kill whoever you want.  If you don't want to avenge your death, you can specify `-` as the *&lttarget>*.
 
-(Discuss whether the hunter should be allowed to kill at any time he dies or only when lynched on [issue #2](https://github.com/Darkhogg/werebot/issues/2))
+> Discuss whether the hunter should be allowed to kill at any time he dies or only when lynched on [issue #2](https://github.com/Darkhogg/werebot/issues/2)
 
 This command might be issued during the night, but when issued during the day, it will be issued *after your death takes effect* and therefore you won't have a voice.  Remember, then, to issue it as `/msg Werebot !revenge <target>`.
 
