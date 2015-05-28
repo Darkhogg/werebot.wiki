@@ -87,7 +87,7 @@ This command must be issued at night, so be sure to do it as `/msg Werebot !deat
 
 ### `!revenge <target>`
 
-As the **hunter**, allows you to use your last breath to grab your shotgun and kill whoever you want.  If you don't want to avenge your death, you can specify `-` as the *&lttarget>*.
+As the **hunter**, allows you to use your last breath to grab your shotgun and kill whoever you want.  If you don't want to avenge your death, you can specify `-` as the *&lt;target>*.
 
 > Discuss whether the hunter should be allowed to kill at any time he dies or only when lynched on [issue #2](https://github.com/Darkhogg/werebot/issues/2)
 
@@ -96,3 +96,12 @@ This command might be issued during the night, but when issued during the day, i
 This command is aliased as `!rev`.
 
 
+### `!love <target1> <target2>`
+
+As **cupid**, during the preparation phase, lets you select two lovers.  Both *&lt;target1>* and *&lt;target2> might be `-`, letting the bot select the lover randomly.
+
+The selected lovers will commit suicide if the other one dies, killing himself instantly.  They will become a side of their own, winning if they're the only ones alive.  This is specially important if they're initially on different sides, such as one being a werewolf and the other a villager.
+
+Cupid itself *can* be one of the lovers.  They can't be both the same player.
+
+This command must be issued during preparation time, so be sure to do it as `/msg Werebot !death <target>`.
