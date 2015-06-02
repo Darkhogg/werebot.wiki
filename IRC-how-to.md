@@ -58,3 +58,6 @@ If your nickname is already in use when you access the network, wither by someon
   + The `<password>` is the password you use to identify
 
 This commands will let you recover your nickname.  You must identify afterwards, using the command on the previous step.
+
+
+  [rizon]: http://rizon.net
