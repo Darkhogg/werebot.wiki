@@ -27,7 +27,7 @@ The rest is common to any other IRC client: A tab will open for general network 
 
 **HexChat** is a multiplatform open-source desktop client based on XChat.  It is a simple yet powerful client with lots of customization options.
 
-The first thing to do is to download the client from [the official site][HexChat] and proceed to install it.  Be sure to selec and install the *Python 2.7 Plugin* during installation.
+The first thing to do is to download the client from [the official site][HexChat] and proceed to install it.  Be sure to select and install the *Python 2.7 Plugin* during installation.
 
   [HexChat]: https://hexchat.github.io/downloads.html
 
@@ -43,7 +43,7 @@ Search for *Rizon* in the list, select it and click on *Edit*.  Modify settings 
   + In the *Login method* dropdown, select *NickServ*.  Any of the two options works in Rizon.
   + In the *Password* box, enter the password you used in the [nick registration](#nick-registration) section to register your nickname.  If you have not registered your nickname yet, leave it blank.
 
-After you close the *Edit* dialog, click on the *Favor* button and mark the *Show favorites only* to hide fro the list all other networks.
+After you close the *Edit* dialog, click on the *Favor* button and mark the *Show favorites only* to hide other networks from the list.
 
 You should now click *Connect*, which will open the main client window.  The rest is common to any other IRC client: A tab will open for general network info, and each channel you join will use an extra tab.  All IRC commands are available as usual.
 
