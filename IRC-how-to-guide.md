@@ -27,9 +27,9 @@ The rest is common to any other IRC client: A tab will open for general network 
 
 **HexChat** is a multiplatform open-source desktop client based on XChat.  It is a simple yet powerful client with lots of customization options.
 
-The first thing to do is to download the client from [the official site][HexChat] and procees to install it.  
+The first thing to do is to download the client from [the official site][HexChat] and proceed to install it.  Be sure to selec and install the *Python 2.7 Plugin* during installation.
 
-  [HexChat]: https://hexchat.github.io/
+  [HexChat]: https://hexchat.github.io/downloads.html
 
 When you first launch the client, the *Network* view opens.  Here, you can configure the nickname you want to use and any alternatives to automatically use if your original nick is not available for any reason.  This is also where you select which networks to use and how to connect to them.
 
@@ -47,9 +47,7 @@ After you close the *Edit* dialog, click on the *Favor* button and mark the *Sho
 
 You should now click *Connect*, which will open the main client window.  The rest is common to any other IRC client: A tab will open for general network info, and each channel you join will use an extra tab.  All IRC commands are available as usual.
 
-#### Helper Script
-
-If you use HexChat, there's a [helper script](https://gist.github.com/Darkhogg/333ca79ee42dfd7c15d5) available that will make the user experience a bit better.
+If you choose to install HexChat, there's a [helper script](https://gist.github.com/Darkhogg/333ca79ee42dfd7c15d5) available that will make the user experience a bit better.
 
 This script will make you send all commands directly to the bot instead of them being written in the channel and will automatically join any channels to which the bot invites you.
 
