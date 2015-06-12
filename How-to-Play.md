@@ -44,11 +44,65 @@ Werewolves are regular citizens during the day, but at night, they become blood-
 At night, wolves will discuss who they want to attack and kill at their own private IRC channel.  when they're done talking, they can [[vote who to kill|Commands#kill-victim]].  If they don't reach consensus, the most voted villager will be attacked; if a tie happens, a random victim will be chosen from the most voted villagers.
 
 
+### The Thief
+
+> **TO-DO**
+
+
+### Cupid
+
+> **TO-DO**
+
+
+### The Seer
+
+> **TO-DO**
+
+
+### The Witch
+
+> **TO-DO**
+
+
+### The Hunter
+
+> **TO-DO**
+
+
 Victory
 -------
 
-The game can end with the following conditions:
+All characters are added, at the start of the game, to a *side*.  Sides are the different groups of people that might win or lose the game, and a single player might belong to multiple sides.
 
-  + **Villagers** win when every werewolf is killed and at least one villager is alive.
-  + **Werewolves** win when every villager is killed and at least one werewolf is alive.
-  + If at the end of a day or night *everyone* is dead, nobody wins.
+There are a certain number of conditions that make sides winners or losers.  The game end when a side wins or when no players remain in the game.
+
+In order to determine who wins or loses, the game follows this reasoning:
+
+  - If any of the player sides has lost, the player loses.
+  - *else*, if any of the player sides has won, the player wins.
+  - *else*, the player loses.
+
+Unless stated otherwise, dead players win when their side wins.
+
+### The Town
+
+The town is composed by the villagers and most of the special roles.  In order to win, the town must kill every werewolf in the game as well as the flutist.
+
+
+### The Werewolves
+
+The werewolves are composed by all wolves in the game, as well as any players that have converted to a werewolf during the game, such as the savage kid or an infected  player.  In order to win, the werewolves must kill all other players.
+
+
+### The Lovers
+
+The lovers are composed by the two people designated by Cupid at the start of the game.  The lovers preserve their original sides and can, as long as they remain alive, win normally as part of the town or the werewolves.  They **must**, however, be alive at the end of the game in order to win.  If they are the only players alone at the end of the game, they win.
+
+
+### The White Wolf
+
+> **TO-DO**
+
+### The Flutist
+
+> **TO-DO**
