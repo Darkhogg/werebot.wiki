@@ -59,6 +59,11 @@ At night, wolves will discuss who they want to attack and kill at their own priv
 > **TO-DO**
 
 
+### The Kid
+
+> **TO-DO**
+
+
 ### The Witch
 
 > **TO-DO**
