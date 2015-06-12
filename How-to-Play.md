@@ -1,6 +1,6 @@
 The **Werebot** acts as the moderator of a *Werewolves* game, listening to commands and informing of everything that happens in the game.  A game consists of an initial preparation phase, followed by alternating day/night phases.
 
-> This game takes place entirely in an IRC channel.  If you don't know what that means or have some doubts about how to access the channel, read the [[IRC how-to]].
+> This game takes place entirely in an IRC channel.  If you don't know what that means or have some doubts about how to access the channel, read the [[IRC how to guide]].
 
 Game Phases
 -----------
