@@ -105,4 +105,21 @@ If your nickname is already in use when you access the network, wither by someon
 This commands will let you recover your nickname.  You must identify afterwards, using the command on the previous step.
 
 
+#### 4. Automatic Identification
+
+Luckily, most clients come with tools to automatically identify to *NickServ* when you connect, so you don't have to do it manually all the time.
+
+##### Automatic Identification on qChat
+
+When connecting to [qChat](#qchat-web), a dropdown will select the type of authentication to use.  Select *NickServ* and write down your password below.
+
+That's it.  Sadly, you'll need to fill in your password any time you anter the network via qChat.  If you're going to enter frequently, though, it's more than reccommended that you use [HexChat](#hexchat-desktop) instead.
+
+
+##### Automatic Identification on HexChat
+
+On the *Network List*, which can be opened from the *HexChat* menu, select *Rizon* and click *Edit*.  There, in the *Login Method* dropdown select `NickServ` (any of the two options is ok).  Enter your password below and save the changes.
+
+You will need to restart the client for changes to take effect, but from now on you will identify automatically when you enter the network.
+
   [rizon]: http://rizon.net
