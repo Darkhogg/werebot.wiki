@@ -14,7 +14,7 @@ In order to enter any IRC network, you need to use an IRC client.  In this how-t
 
 To access Rizon via qChat, go to <http://qchat.rizon.net> and start chatting!  However, we recommend you use the following link:
 
-**http://qchat.rizon.net/?channels=werebot%2Cwerebot.talk&uio=MTY9dHJ1ZSY5PXRydWUmMTI9dHJ1ZQ6c**
+**http://qchat.rizon.net/?channels=werebot&uio=MTY9dHJ1ZSY5PXRydWUmMTI9dHJ1ZQ6c**
 
 With this last big link, you will automatically join the *Werebot* channels upon joining, and the client will be configured minimally for a better and easier experience.
 
@@ -35,7 +35,7 @@ When you first launch the client, the *Network* view opens.  Here, you can confi
 
 Search for *Rizon* in the list, select it and click on *Edit*.  Modify settings in the following ways:
 
-  + In the top of the dialog, click on the *Autojoin Channels* tab.  Here, add the channels `#werebot` and `#werebot.talk`.  No passwords are required.
+  + In the top of the dialog, click on the *Autojoin Channels* tab.  Here, add the channel `#werebot`.  No passwords are required.
   + Mark the *Connect to this netweork automatically* to automatically join Rizon on launch.
   + Mark the *Use SSL for all the servers on this network* to always use encrypted connections.
   + Mark the *Accept invalid SSL certificates* to allow self-signed certificates (like the one Rizon uses).
